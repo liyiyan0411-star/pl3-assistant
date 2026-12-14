@@ -5,8 +5,13 @@
   "verification": "甘肃省体彩网交叉核验20期一致",
   "verified_count": 20,
   "verification_url": "https://www.gstc.org.cn/wanfa/pl3_history",
-  "fetched_at": "2026-12-13T23:50:55+00:00",
+  "fetched_at": "2026-12-14T14:15:35+00:00",
   "draws": [
+    {
+      "period": "26334",
+      "date": "2026-12-14",
+      "number": "789"
+    },
     {
       "period": "26333",
       "date": "2026-12-13",
@@ -501,11 +506,6 @@
       "period": "26235",
       "date": "2026-09-02",
       "number": "779"
-    },
-    {
-      "period": "26234",
-      "date": "2026-09-01",
-      "number": "301"
     }
   ]
 }
